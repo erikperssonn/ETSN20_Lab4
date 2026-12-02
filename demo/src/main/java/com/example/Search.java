@@ -15,7 +15,7 @@ public class Search {
         this.file = file;
     }
 
-    public String run(){
+    public ArrayList<String> run(){
         File file = new File(this.file);
         Scanner reader = null;
         try{
@@ -34,7 +34,7 @@ public class Search {
             }
         }
 
-        return matchingLines.toString();
+        return matchingLines;
 
 
     }

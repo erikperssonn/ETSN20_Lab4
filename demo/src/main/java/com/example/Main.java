@@ -1,6 +1,6 @@
 package com.example;
 
-import java.io.FileReader;
+import java.util.ArrayList;
 
 public class Main {
     public static void main(String[] args) {
@@ -13,8 +13,9 @@ public class Main {
         switch (command) {
             case "search":
                 Search search = new Search(pattern, file);
-                String result = search.run();
-                System.out.println(result);
+                ArrayList<String> result = search.run();
+                System.out.println("RESULTS:");
+                result.stream().forEach(System.out::println);
                 break;
         
             default:
